@@ -364,7 +364,7 @@
       "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
       "url": "https://arxiv.org/pdf/2501.02430",
       "topics": [
-        "other"
+        "debias"
       ]
     },
     {
@@ -1439,7 +1439,7 @@
       "target": "paper:marouf2023rethinking"
     },
     {
-      "source": "topic:other",
+      "source": "topic:debias",
       "target": "paper:wang2025folder"
     },
     {
@@ -1951,19 +1951,19 @@
     "by_topic": {
       "compression": 35,
       "gaussian": 14,
-      "debias": 19,
+      "debias": 20,
       "regularization": 17,
       "privacy": 5,
       "efficient": 21,
       "continual": 31,
       "nas": 0,
-      "other": 17
+      "other": 16
     },
     "by_source": {
       "regex": 7,
-      "openalex": 61,
+      "openalex": 62,
       "openalex,regex": 17,
-      "none": 17
+      "none": 16
     }
   }
 }
