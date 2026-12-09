@@ -10,7 +10,7 @@
     - Attilio Fiandrotti
     - Enzo Tartaglione
     - Marco Grangetto
-- id: spadaro2024method
+- id: spadaro2024methodb
   type: misc
   title: METHOD FOR ENHANCED IMAGE ENCODING AND DECODING USING A GRAPH-BASED ATTENTION BLOCK, AND RELATED ENCODER AND DECODER
   year: 2024
@@ -19,39 +19,12 @@
   doi: ""
   authors:
     - Gabriele Spadaro
-    - Enzo Tartaglione
-    - ZULUAGA Jhony Heriberto GIRALDO
-    - Marco Grangetto
-    - Attilio Fiandrotti
-    - others
-- id: presta2024method
-  type: misc
-  title: METHOD FOR LEARNED IMAGE COMPRESSION AND RELATED AUTOENCODER
-  year: 2024
-  venue: ""
-  url: "https://iris.unito.it/handle/2318/2037386"
-  doi: ""
-  authors:
     - Alberto Presta
-    - Attilio Fiandrotti
-    - Marco Grangetto
     - Enzo Tartaglione
-    - others
-- id: presta2024method
-  type: misc
-  title: METHOD FOR LEARNED IMAGE DECOMPRESSION AND RELATED DECODER NETWORK AND DECODER-ENCODER ARCHITECTURE
-  year: 2024
-  venue: ""
-  url: ""
-  doi: ""
-  authors:
-    - Alberto Presta
-    - Gabriele Spadaro
-    - Enzo Tartaglione
-    - Attilio Fiandrotti
+    - Jhony Heriberto Giraldo Zuluaga
     - Marco Grangetto
-    - others
-- id: presta2024method
+    - Attilio Fiandrotti
+- id: presta2024methodb
   type: misc
   title: METHOD FOR LEARNED IMAGE DECOMPRESSION AND RELATED DECODER NETWORK AND DECODER-ENCODER ARCHITECTURE
   year: 2024
@@ -65,7 +38,7 @@
     - Attilio Fiandrotti
     - Marco Grangetto
     - others
-- id: spadaro2024method
+- id: spadaro2024methodc
   type: misc
   title: METHOD FOR REDUCING LATENCY IN VIDEO TRANSMISSION
   year: 2024
@@ -73,21 +46,10 @@
   url: ""
   doi: ""
   authors:
-    - CAGNAZZO Marco, VALENZISE Giuseppe, TARTAGLIONE Enzo VIJAYARATNAM Melan
-- id: spadaro2024method
-  type: misc
-  title: METHOD FOR ENHANCED IMAGE ENCODING AND DECODING USING A GRAPH-BASED ATTENTION BLOCK, AND RELATED ENCODER AND DECODER
-  year: 2023
-  venue: ""
-  url: ""
-  doi: ""
-  authors:
-    - Gabriele Spadaro
-    - Alberto Presta
+    - Marco Cagnazzo
+    - Giuseppe Valenzise
     - Enzo Tartaglione
-    - Jhony Heriberto Giraldo Zuluaga
-    - Marco Grangetto
-    - Attilio Fiandrotti
+    - Melan Vijayaratnam
 - id: tartaglione2022method
   type: misc
   title: Method and apparatus for pruning neural networks
@@ -98,7 +60,7 @@
   authors:
     - Enzo Tartaglione
     - Marco Grangetto
-    - Francesco and Odierna
+    - Francesco Odierna
     - Andrea Bragagnolo
     - Attilio Fiandrotti
 - id: fiandrotti2021neural

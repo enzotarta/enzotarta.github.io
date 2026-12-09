@@ -22,9 +22,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install deps
-        run: pip install "bibtexparser>=1.4,<2" pyyaml
+        run: pip install "bibtexparser>=1.4,<2" pyyaml openpyxl
 
-      - name: Rebuild publications from publications/*.bib
+      - name: Rebuild publications from publications/publications.xlsx
         id: publications
         run: python tools/build_publications.py
 
@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _data/publications _data/citations.json _data/research_tree.json
+          git add publications/*.bib _data/publications _data/citations.json _data/research_tree.json
           if git diff --cached --quiet; then
             echo "no changes"
           else

@@ -1,3 +1,15 @@
+- id: pastore2026aracnet
+  type: inproceedings
+  title: "AracNet: Revealing Debiasing Signals across Layers with Shallow Monitors"
+  year: 2026
+  venue: European Conference on Computer Vision (ECCV)
+  url: "https://openreview.net/forum?id=ZilmEwXWSH"
+  doi: ""
+  authors:
+    - Vito Paolo Pastore
+    - Massimiliano Ciranni
+    - Enzo Tartaglione
+    - Vittorio Murino
 - id: de2026bias
   type: inproceedings
   title: "Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models"
@@ -39,6 +51,18 @@
     - Giuseppe Valenzise
     - Enzo Tartaglione
     - Sung-Ho Bae
+- id: marouf2026decoupled
+  type: inproceedings
+  title: Decoupled Mode Connectivity for Base-to-Novel Generalization in Vision-Language Models
+  year: 2026
+  venue: The Fortieth Annual Conference on Neural Information Processing Systems
+  url: "https://arxiv.org/abs/2611.09655"
+  doi: ""
+  authors:
+    - Imad Eddine Marouf
+    - Khalid Oublal
+    - Enzo Tartaglione
+    - Stéphane Lathuilière
 - id: mazouz2026distilling
   type: article
   title: "Distilling Learned Image Compression Models: An Analytical Approach for Low-Latency FPGA Deployment"
@@ -145,6 +169,17 @@
     - Victor Quétu
     - Van-Tam Nguyen
     - Enzo Tartaglione
+- id: eteke2026targeting
+  type: inproceedings
+  title: "Nix and Fix: Targeting 1000x Compression of 3D Gaussian Splatting with Diffusion Models"
+  year: 2026
+  venue: 2026 IEEE International Conference on Image Processing (ICIP)
+  url: "https://arxiv.org/abs/2602.04549"
+  doi: ""
+  badge: Oral
+  authors:
+    - Cem Eteke
+    - Enzo Tartaglione
 - id: tran2025rave
   type: article
   title: "RAVE: Rate-Adaptive Visual Encoding for 3D Gaussian Splatting"
@@ -173,6 +208,16 @@
     - Mihai Mitrea
     - Enzo Tartaglione
     - Attilio Fiandrotti
+- id: tartaglione2026sola
+  type: inproceedings
+  title: "SOLA: A Structured Operator Library for Attention in Pretrained Vision Transformers"
+  year: 2026
+  venue: The Fortieth Annual Conference on Neural Information Processing Systems
+  url: ""
+  doi: ""
+  authors:
+    - Enzo Tartaglione
+    - Vito Paolo Pastore
 - id: anonymous2026study
   type: inproceedings
   title: Study of Training Dynamics for Memory-Constrained Fine-Tuning
@@ -198,6 +243,15 @@
     - Carlo Alberto Barbano
     - Piero Fraternali
     - Mathieu Fontaine
+    - Enzo Tartaglione
+- id: tartaglione2026uncertainty
+  type: inproceedings
+  title: Uncertainty as an Underconstrained Axis in Lossy Compression
+  year: 2026
+  venue: The Fortieth Annual Conference on Neural Information Processing Systems
+  url: ""
+  doi: ""
+  authors:
     - Enzo Tartaglione
 - id: marouf2025no
   type: article
@@ -716,7 +770,7 @@
     - Van-Tam Nguyen
     - Enzo Tartaglione
     - Tuan Dinh
-- id: nahon2023mining
+- id: vijayaratnam2023all
   type: inproceedings
   title: "All predictions matter: an online video prediction approach"
   year: 2023
@@ -797,19 +851,6 @@
     - Giovanna Varni
     - Enzo Tartaglione
     - Van-Tam Nguyen
-- id: nahon2023mining
-  type: inproceedings
-  title: "Mental state classification using EEG signals: ethics, law and challenges"
-  year: 2023
-  venue: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery - workshop track
-  url: ""
-  doi: ""
-  authors:
-    - Rémi Nahon
-    - Nasim Bagheri
-    - Giovanna Varni
-    - Enzo Tartaglione
-    - Van-Tam Nguyen
 - id: Nahon_2023_ICCV
   type: inproceedings
   title: Mining bias-target Alignment from Voronoi Cells
@@ -840,7 +881,7 @@
     - Giacomo Vaudano
     - Andrea Boghi
     - Mauro Bergui
-- id: wang2023optimized
+- id: wang2023optimizedb
   type: inproceedings
   title: Optimized preprocessing and Tiny ML for Attention State Classification
   year: 2023
@@ -1017,40 +1058,13 @@
     - José Ramón Hervás
     - Tatiana Silva
     - others
-- id: tartaglione2022marco
+- id: aldinucci2022deephealth
   type: incollection
   title: "The DeepHealth Toolkit: A Key European Free and Open-Source Software for Deep Learning and Computer Vision Ready to Exploit Heterogeneous HPC and Cloud Architectures"
   year: 2022
   venue: Technologies and Applications for Big Data Value
   url: "https://doi.org/10.1007/978-3-030-78307-5_9"
   doi: 10.1007/978-3-030-78307-5_9
-  authors:
-    - Marco Aldinucci
-    - David Atienza
-    - Federico Bolelli
-    - Mónica Caballero
-    - Iacopo Colonnelli
-    - José Flich
-    - Jon A. Gómez
-    - David González
-    - Costantino Grana
-    - Marco Grangetto
-    - Simone Leo
-    - Pedro López
-    - Dana Oniga
-    - Roberto Paredes
-    - Luca Pireddu
-    - Eduardo Quiñones
-    - Tatiana Silva
-    - Enzo Tartaglione
-    - Marina Zapater
-- id: aldinucci2022deephealth
-  type: incollection
-  title: "The DeepHealth Toolkit: A Key European Free and Open-Source Software for Deep Learning and Computer Vision Ready to Exploit Heterogeneous HPC and Cloud Architectures"
-  year: 2022
-  venue: Technologies and Applications for Big Data Value
-  url: ""
-  doi: ""
   authors:
     - Marco Aldinucci
     - David Atienza

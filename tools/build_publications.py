@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Parse the .bib files in publications/ and write structured YAML to
+"""Generate publications/*.bib from publications/publications.xlsx (when the
+spreadsheet exists), then parse the .bib files and write structured YAML to
 _data/publications/ for Jekyll to render.
 
 Each output file is a list of entries (newest first) with normalized fields:
   - id, type, title, authors, venue, year, url, doi, badge
 
-An optional `badge` field in a .bib entry (e.g. badge={Oral}) is shown next
-to the venue and puts the paper in "Selected publications".
+An optional badge (e.g. Oral) is shown next to the venue and puts the paper
+in "Selected publications".
 
 Usage:  python3 tools/build_publications.py
 """
@@ -23,6 +24,7 @@ from bibtexparser.bparser import BibTexParser
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "_data" / "publications"
 BIB_DIR = ROOT / "publications"
+SHEET = BIB_DIR / "publications.xlsx"
 
 SOURCES = ("preprints", "main", "patents", "datasets")
 
@@ -158,6 +160,9 @@ def yaml_str(s: str) -> str:
 
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    if SHEET.exists():
+        from publications_sheet import write_bibs
+        print(f"generated from {SHEET.name}: {write_bibs(SHEET, BIB_DIR)}")
     for name in SOURCES:
         try:
             print(f"reading {name} ... ", end="", flush=True)

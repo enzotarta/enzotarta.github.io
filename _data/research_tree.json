@@ -77,6 +77,19 @@
       ]
     },
     {
+      "id": "paper:pastore2026aracnet",
+      "type": "paper",
+      "label": "AracNet: Revealing Debiasing Signals across Layers with Shallow Monitors",
+      "year": 2026,
+      "venue": "European Conference on Computer Vision (ECCV)",
+      "url": "https://openreview.net/forum?id=ZilmEwXWSH",
+      "topics": [
+        "continual",
+        "debias",
+        "regularization"
+      ]
+    },
+    {
       "id": "paper:de2026bias",
       "type": "paper",
       "label": "Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models",
@@ -109,6 +122,20 @@
       "topics": [
         "compression",
         "gaussian"
+      ]
+    },
+    {
+      "id": "paper:marouf2026decoupled",
+      "type": "paper",
+      "label": "Decoupled Mode Connectivity for Base-to-Novel Generalization in Vision-Language Models",
+      "year": 2026,
+      "venue": "The Fortieth Annual Conference on Neural Information Processing Systems",
+      "url": "https://arxiv.org/abs/2611.09655",
+      "topics": [
+        "continual",
+        "efficient",
+        "gaussian",
+        "regularization"
       ]
     },
     {
@@ -205,6 +232,18 @@
       ]
     },
     {
+      "id": "paper:eteke2026targeting",
+      "type": "paper",
+      "label": "Nix and Fix: Targeting 1000x Compression of 3D Gaussian Splatting with Diffusion Models",
+      "year": 2026,
+      "venue": "2026 IEEE International Conference on Image Processing (ICIP)",
+      "url": "https://arxiv.org/abs/2602.04549",
+      "topics": [
+        "compression",
+        "gaussian"
+      ]
+    },
+    {
       "id": "paper:tran2025rave",
       "type": "paper",
       "label": "RAVE: Rate-Adaptive Visual Encoding for 3D Gaussian Splatting",
@@ -229,6 +268,17 @@
       ]
     },
     {
+      "id": "paper:tartaglione2026sola",
+      "type": "paper",
+      "label": "SOLA: A Structured Operator Library for Attention in Pretrained Vision Transformers",
+      "year": 2026,
+      "venue": "The Fortieth Annual Conference on Neural Information Processing Systems",
+      "url": "",
+      "topics": [
+        "other"
+      ]
+    },
+    {
       "id": "paper:anonymous2026study",
       "type": "paper",
       "label": "Study of Training Dynamics for Memory-Constrained Fine-Tuning",
@@ -246,6 +296,17 @@
       "year": 2026,
       "venue": "INTERSPEECH",
       "url": "https://arxiv.org/abs/2509.26207",
+      "topics": [
+        "compression"
+      ]
+    },
+    {
+      "id": "paper:tartaglione2026uncertainty",
+      "type": "paper",
+      "label": "Uncertainty as an Underconstrained Axis in Lossy Compression",
+      "year": 2026,
+      "venue": "The Fortieth Annual Conference on Neural Information Processing Systems",
+      "url": "",
       "topics": [
         "compression"
       ]
@@ -711,7 +772,7 @@
       ]
     },
     {
-      "id": "paper:nahon2023mining",
+      "id": "paper:vijayaratnam2023all",
       "type": "paper",
       "label": "All predictions matter: an online video prediction approach",
       "year": 2023,
@@ -795,17 +856,6 @@
       ]
     },
     {
-      "id": "paper:nahon2023mining",
-      "type": "paper",
-      "label": "Mental state classification using EEG signals: ethics, law and challenges",
-      "year": 2023,
-      "venue": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery - workshop track",
-      "url": "",
-      "topics": [
-        "efficient"
-      ]
-    },
-    {
       "id": "paper:Nahon_2023_ICCV",
       "type": "paper",
       "label": "Mining bias-target Alignment from Voronoi Cells",
@@ -830,7 +880,7 @@
       ]
     },
     {
-      "id": "paper:wang2023optimized",
+      "id": "paper:wang2023optimizedb",
       "type": "paper",
       "label": "Optimized preprocessing and Tiny ML for Attention State Classification",
       "year": 2023,
@@ -982,23 +1032,12 @@
       ]
     },
     {
-      "id": "paper:tartaglione2022marco",
-      "type": "paper",
-      "label": "The DeepHealth Toolkit: A Key European Free and Open-Source Software for Deep Learning and Computer Vision Ready to Exploit Heterogeneous HPC and Cloud Architectures",
-      "year": 2022,
-      "venue": "Technologies and Applications for Big Data Value",
-      "url": "https://doi.org/10.1007/978-3-030-78307-5_9",
-      "topics": [
-        "other"
-      ]
-    },
-    {
       "id": "paper:aldinucci2022deephealth",
       "type": "paper",
       "label": "The DeepHealth Toolkit: A Key European Free and Open-Source Software for Deep Learning and Computer Vision Ready to Exploit Heterogeneous HPC and Cloud Architectures",
       "year": 2022,
       "venue": "Technologies and Applications for Big Data Value",
-      "url": "",
+      "url": "https://doi.org/10.1007/978-3-030-78307-5_9",
       "topics": [
         "other"
       ]
@@ -1279,6 +1318,18 @@
       "target": "paper:mazouz2025lightweight"
     },
     {
+      "source": "topic:continual",
+      "target": "paper:pastore2026aracnet"
+    },
+    {
+      "source": "topic:debias",
+      "target": "paper:pastore2026aracnet"
+    },
+    {
+      "source": "topic:regularization",
+      "target": "paper:pastore2026aracnet"
+    },
+    {
       "source": "topic:compression",
       "target": "paper:de2026bias"
     },
@@ -1297,6 +1348,22 @@
     {
       "source": "topic:gaussian",
       "target": "paper:ali2026compression"
+    },
+    {
+      "source": "topic:continual",
+      "target": "paper:marouf2026decoupled"
+    },
+    {
+      "source": "topic:efficient",
+      "target": "paper:marouf2026decoupled"
+    },
+    {
+      "source": "topic:gaussian",
+      "target": "paper:marouf2026decoupled"
+    },
+    {
+      "source": "topic:regularization",
+      "target": "paper:marouf2026decoupled"
     },
     {
       "source": "topic:compression",
@@ -1352,6 +1419,14 @@
     },
     {
       "source": "topic:compression",
+      "target": "paper:eteke2026targeting"
+    },
+    {
+      "source": "topic:gaussian",
+      "target": "paper:eteke2026targeting"
+    },
+    {
+      "source": "topic:compression",
       "target": "paper:tran2025rave"
     },
     {
@@ -1365,6 +1440,10 @@
     {
       "source": "topic:gaussian",
       "target": "paper:eddine2026security"
+    },
+    {
+      "source": "topic:other",
+      "target": "paper:tartaglione2026sola"
     },
     {
       "source": "topic:continual",
@@ -1373,6 +1452,10 @@
     {
       "source": "topic:compression",
       "target": "paper:diecidue2025silence"
+    },
+    {
+      "source": "topic:compression",
+      "target": "paper:tartaglione2026uncertainty"
     },
     {
       "source": "topic:continual",
@@ -1616,11 +1699,11 @@
     },
     {
       "source": "topic:debias",
-      "target": "paper:nahon2023mining"
+      "target": "paper:vijayaratnam2023all"
     },
     {
       "source": "topic:efficient",
-      "target": "paper:nahon2023mining"
+      "target": "paper:vijayaratnam2023all"
     },
     {
       "source": "topic:compression",
@@ -1671,10 +1754,6 @@
       "target": "paper:nahon2023mental"
     },
     {
-      "source": "topic:efficient",
-      "target": "paper:nahon2023mining"
-    },
-    {
       "source": "topic:continual",
       "target": "paper:Nahon_2023_ICCV"
     },
@@ -1692,7 +1771,7 @@
     },
     {
       "source": "topic:other",
-      "target": "paper:wang2023optimized"
+      "target": "paper:wang2023optimizedb"
     },
     {
       "source": "topic:debias",
@@ -1777,10 +1856,6 @@
     {
       "source": "topic:other",
       "target": "paper:quinones2022deephealth"
-    },
-    {
-      "source": "topic:other",
-      "target": "paper:tartaglione2022marco"
     },
     {
       "source": "topic:other",
@@ -1946,22 +2021,22 @@
     }
   ],
   "stats": {
-    "papers": 102,
+    "papers": 105,
     "topics": 8,
     "by_topic": {
-      "compression": 35,
-      "gaussian": 14,
-      "debias": 20,
-      "regularization": 17,
+      "compression": 37,
+      "gaussian": 16,
+      "debias": 21,
+      "regularization": 19,
       "privacy": 5,
       "efficient": 21,
-      "continual": 31,
+      "continual": 33,
       "nas": 0,
       "other": 16
     },
     "by_source": {
-      "regex": 7,
-      "openalex": 62,
+      "regex": 8,
+      "openalex": 64,
       "openalex,regex": 17,
       "none": 16
     }
