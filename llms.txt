@@ -23,10 +23,10 @@
 - Finalist, Multimedia Rising Star Award, IEEE MMSP 2025
 - Eduardo Caianiello Award, ICIAP 2023
 - Keynote speaker, Picture Coding Symposium (PCS) 2025
-- Area Chair: NeurIPS, CVPR, ICML, ICLR, ICASSP; Associate Editor of IEEE TNNLS and EURASIP JIVP; Action Editor of TMLR
+- Area Chair: NeurIPS, CVPR, ICML, ICLR, ICASSP; senior-level Area Chair at IJCAI 2027 (oversees the Senior Program Committee); Associate Editor of IEEE TNNLS and EURASIP JIVP; Action Editor of TMLR
 - Elected member of the IEEE Signal Processing Society Multimedia Signal Processing Technical Committee (MMSP TC), 2026
 - Peer review recognitions: Top Area Chair, NeurIPS 2026; Outstanding Reviewer, CVPR 2025, ICLR 2025, CVPR 2021
-- Supervision: 6 Ph.D. graduates, 10 Ph.D. students in progress
+- Supervision: 7 Ph.D. graduates, 9 Ph.D. students in progress
 
 ## Key resources
 

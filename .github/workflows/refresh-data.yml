@@ -25,6 +25,7 @@ jobs:
         run: pip install "bibtexparser>=1.4,<2" pyyaml
 
       - name: Rebuild publications from publications/*.bib
+        id: publications
         run: python tools/build_publications.py
 
       - name: Refresh citations from Google Scholar (via SerpAPI)
@@ -36,6 +37,8 @@ jobs:
         run: python tools/build_research_tree.py
 
       - name: Commit changes if any
+        # Save the publications even if citations or the research tree failed
+        if: ${{ !cancelled() && steps.publications.outcome == 'success' }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

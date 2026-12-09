@@ -67,10 +67,11 @@ He has {{ site.data.publications.main | size }} peer-reviewed publications; his 
 
 ## Supervision {#supervision}
 
-Six Ph.D. graduates and ten Ph.D. students in progress, as well as two postdocs, two research engineers and more than twenty Master's-level students.
+Seven Ph.D. graduates and nine Ph.D. students in progress, as well as two postdocs, two research engineers and more than twenty Master's-level students.
 
 | Ph.D. graduate | Defense |
 |:---|---:|
+| **Zhu Liao**, *Layer Removability in Deep Neural Networks: Inducing, Identifying, and Training for Depth Reduction*. Co-supervisor. | Nov 2026 |
 | **Imad Eddine Marouf**, *Beyond Fine-Tuning: Continual Adaptation of Pretrained Vision Models*. Co-director with S. Lathuilière. | Oct 2026 |
 | **Victor Quétu**, *From Weights to Layers: Deep Neural Network Compression for Efficient Inference*. Co-director with G. Richard. Four A\* papers (one oral) and the Eduardo Caianiello Award at ICIAP 2023. | Mar 2026 |
 | **Gabriele Spadaro**, *Adaptive Compression: From Visual Data to Efficient and Transferable Models*. Co-director with A. Fiandrotti, joint Ph.D. with the University of Turin, awarded with honors. | Dec 2025 |
@@ -78,7 +79,7 @@ Six Ph.D. graduates and ten Ph.D. students in progress, as well as two postdocs,
 | **Carl De Sousa Trias**, *Robust Watermarking for Neural Networks in Multimedia Tasks*. Co-supervisor. | Jun 2025 |
 | **Melan Vijayaratnam**, *Temporal Extrapolation for Zero-Latency Video Transmission*. Co-supervisor. | Oct 2024 |
 
-- **Ph.D. students in progress**: Rayyan Ahmed, Kian Bakhtari, Ivan Luiz De Moura Matos, Dorian Gailhard, Zhu Liao, Leonardo Magliolo, Salaheldin Mohamed, Lê Trung Nguyen, Yinghao Wang
+- **Ph.D. students in progress**: Rayyan Ahmed, Kian Bakhtari, Ivan Luiz De Moura Matos, Dorian Gailhard, Leonardo Magliolo, Salaheldin Mohamed, Lê Trung Nguyen, Yinghao Wang
 - **Official thesis director** (CIFRE thesis, supervised in industry): Thomas Pouponneau
 - **Postdocs**: Ekaterina Iakovleva, Marta Milovanovic
 
@@ -91,6 +92,7 @@ Six Ph.D. graduates and ten Ph.D. students in progress, as well as two postdocs,
 ## Conference Leadership and Memberships {#memberships}
 
 - **Technical Committee**: IEEE Signal Processing Society Multimedia Signal Processing Technical Committee (MMSP TC), elected member (2026)
+- **Senior Area Chair level**: IJCAI (2027), where the role is titled Area Chair and oversees the Senior Program Committee
 - **Area Chair**: NeurIPS (2025, 2026), CVPR (2027), ICML (2026, 2027), ICLR (2026, 2027), ICASSP (2026, 2027), IJCNN (2025, 2026), ICME (2026)
 - **Senior Program Committee**: AAAI (2027), IJCAI-ECAI (2026)
 - **Session Chair**: ICPR (2026), ECML-PKDD (2024), ICIP (2022)

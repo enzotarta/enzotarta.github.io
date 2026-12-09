@@ -28,6 +28,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -42,6 +43,7 @@ OVERRIDES_FILE = ROOT / "_data" / "research_tree_overrides.yml"
 OUT           = ROOT / "_data" / "research_tree.json"
 OPENALEX_ID   = "A5046851981"
 USER_AGENT    = "enzotarta.github.io/1.0 (mailto:enzo.tartaglione@telecom-paris.fr)"
+RETRY_WAITS   = (10, 30, 90)   # seconds between attempts
 
 OTHER = {"id": "other", "label": "Other", "color": "#94a3b8"}
 
@@ -85,9 +87,19 @@ def load_overrides() -> dict[str, list[str]]:
 # OpenAlex
 
 def fetch(url: str) -> dict:
+    """GET a JSON document, retrying when OpenAlex is busy or unreachable."""
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=45) as r:
-        return json.loads(r.read().decode("utf-8"))
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            code = getattr(exc, "code", None)
+            permanent = code is not None and code != 429 and code < 500
+            if permanent or wait is None:
+                raise
+            print(f"OpenAlex: {exc}, retrying in {wait}s", flush=True)
+            time.sleep(wait)
 
 
 def fetch_openalex_works(author_id: str) -> list[dict]:
