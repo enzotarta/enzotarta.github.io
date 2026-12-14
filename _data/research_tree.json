@@ -958,9 +958,7 @@
       "venue": "The Eleventh International Conference on Learning Representations",
       "url": "https://openreview.net/forum?id=Ph5cJSfD2XN",
       "topics": [
-        "continual",
-        "debias",
-        "regularization"
+        "continual"
       ]
     },
     {
@@ -1818,14 +1816,6 @@
       "target": "paper:barbano2023unbiased"
     },
     {
-      "source": "topic:debias",
-      "target": "paper:barbano2023unbiased"
-    },
-    {
-      "source": "topic:regularization",
-      "target": "paper:barbano2023unbiased"
-    },
-    {
       "source": "topic:compression",
       "target": "paper:vijayaratnam2023unified"
     },
@@ -2026,8 +2016,8 @@
     "by_topic": {
       "compression": 37,
       "gaussian": 16,
-      "debias": 21,
-      "regularization": 19,
+      "debias": 20,
+      "regularization": 18,
       "privacy": 5,
       "efficient": 21,
       "continual": 33,
@@ -2035,8 +2025,8 @@
       "other": 16
     },
     "by_source": {
-      "regex": 8,
-      "openalex": 64,
+      "regex": 7,
+      "openalex": 65,
       "openalex,regex": 17,
       "none": 16
     }
