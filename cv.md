@@ -128,7 +128,7 @@ Eight Ph.D. graduates and eight Ph.D. students in progress, as well as two postd
 Fourteen Ph.D. committees in seven countries: eight as thesis reviewer, one as faculty opponent, three as examiner and jury president, two as committee member.
 
 - **Cem ETEKE**, *Ultra-Low-Bitrate Video Representation and Generative Reconstruction*. Thesis reviewer, Technische Universität München, Germany, Dec 2026
-- **Gabriel Guéganno**, *Apprentissage frugal et compressé pour l’interprétation des scènes sous-marines*. Thesis reviewer and jury president, Université de Bretagne Occidentale, France, Dec 2026
+- **Gabriel Guéganno**, *Apprentissage frugal et compressé pour l’interprétation des scènes sous-marines*. Thesis reviewer and jury president, Université de Bretagne Occidentalec, France, Dec 2026
 - **Trung Anh DANG**, *Towards Reliable and Efficient Continual Learning*. Thesis reviewer, Université d'Orléans, France, Dec 2026
 - **Thomas SERRE**, *Personalized Speech Enhancement in-the-wild through Deep Learning*. Examiner and jury president, Institut Polytechnique de Paris, France, Dec 2026
 - **Martial GUIDEZ**, *Dynamic Neural Network Compression*. Examiner and jury president, INSA Lyon, France, Dec 2026
