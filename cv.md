@@ -67,10 +67,11 @@ He has {{ site.data.publications.main | size }} peer-reviewed publications; his 
 
 ## Supervision {#supervision}
 
-Seven Ph.D. graduates and nine Ph.D. students in progress, as well as two postdocs, two research engineers and more than twenty Master's-level students.
+Eight Ph.D. graduates and eight Ph.D. students in progress, as well as two postdocs, two research engineers and more than twenty Master's-level students.
 
 | Ph.D. graduate | Defense |
 |:---|---:|
+| **Yinghao Wang**, *Robust EEG Brain Decoding through Representation Quality: Informativeness, Invariance, and Evidential Validity*. Co-supervisor. | Dec 2026 |
 | **Zhu Liao**, *Layer Removability in Deep Neural Networks: Inducing, Identifying, and Training for Depth Reduction*. Co-supervisor. | Nov 2026 |
 | **Imad Eddine Marouf**, *Beyond Fine-Tuning: Continual Adaptation of Pretrained Vision Models*. Co-director with S. Lathuilière. | Oct 2026 |
 | **Victor Quétu**, *From Weights to Layers: Deep Neural Network Compression for Efficient Inference*. Co-director with G. Richard. Four A\* papers (one oral) and the Eduardo Caianiello Award at ICIAP 2023. | Mar 2026 |
@@ -79,7 +80,7 @@ Seven Ph.D. graduates and nine Ph.D. students in progress, as well as two postdo
 | **Carl De Sousa Trias**, *Robust Watermarking for Neural Networks in Multimedia Tasks*. Co-supervisor. | Jun 2025 |
 | **Melan Vijayaratnam**, *Temporal Extrapolation for Zero-Latency Video Transmission*. Co-supervisor. | Oct 2024 |
 
-- **Ph.D. students in progress**: Rayyan Ahmed, Kian Bakhtari, Ivan Luiz De Moura Matos, Dorian Gailhard, Leonardo Magliolo, Salaheldin Mohamed, Lê Trung Nguyen, Yinghao Wang
+- **Ph.D. students in progress**: Rayyan Ahmed, Kian Bakhtari, Ivan Luiz De Moura Matos, Dorian Gailhard, Leonardo Magliolo, Salaheldin Mohamed, Lê Trung Nguyen
 - **Official thesis director** (CIFRE thesis, supervised in industry): Thomas Pouponneau
 - **Postdocs**: Ekaterina Iakovleva, Marta Milovanovic
 
@@ -124,10 +125,14 @@ Seven Ph.D. graduates and nine Ph.D. students in progress, as well as two postdo
 
 ## Ph.D. Examination Committees {#exam}
 
-Eleven Ph.D. committees in seven countries: eight as thesis reviewer, one as faculty opponent, two as committee member.
+Fourteen Ph.D. committees in seven countries: eight as thesis reviewer, one as faculty opponent, three as examiner and jury president, two as committee member.
 
 - **Cem ETEKE**, *Ultra-Low-Bitrate Video Representation and Generative Reconstruction*. Thesis reviewer, Technische Universität München, Germany, Dec 2026
+- **Gabriel Guéganno**, *Apprentissage frugal et compressé pour l’interprétation des scènes sous-marines*. Thesis reviewer and jury president, Université de Bretagne Occidentale, France, Dec 2026
 - **Trung Anh DANG**, *Towards Reliable and Efficient Continual Learning*. Thesis reviewer, Université d'Orléans, France, Dec 2026
+- **Thomas SERRE**, *Personalized Speech Enhancement in-the-wild through Deep Learning*. Examiner and jury president, Institut Polytechnique de Paris, France, Dec 2026
+- **Martial GUIDEZ**, *Dynamic Neural Network Compression*. Examiner and jury president, INSA Lyon, France, Dec 2026
+- **Théophile BLARD**, *Complexity-Constrained Learned Image Coding*. Examiner and jury president, INSA Rennes, France, Nov 2026
 - **Ali ZOLJODI**, *Efficient Model Design and Self-Supervised Learning for Real-Time Autonomous Vehicle Perception*. Thesis opponent, Mälardalen University, Sweden, Nov 2026
 - **Saja TAWALBEH**, *Interpretable Capsule Networks for Visual Data*. Thesis reviewer, University of Antwerp, Belgium, May/June 2026
 - **Luca SAVANT AIRA**, *Deep Learning for 3D World Representations*. Thesis reviewer, Politecnico di Torino, Italy, May 2026
