@@ -14,7 +14,7 @@ description: >-
 
 Enzo Tartaglione is a Full Professor of Deep Learning and Efficient AI at Télécom Paris, Institut Polytechnique de Paris, where he heads the Multimedia team. His research covers efficient and fair deep learning, with a focus on regularization: compression, pruning and sparsification of deep models, compact 3D scene representations with 3D Gaussian Splatting, and model debiasing.
 
-His work has been selected for oral presentation at ICLR, AAAI, WACV, ICME and ICIP. He is Principal Investigator of an FIS2 Starting Grant and an ANR JCJC project, has held two Hi!Paris chairs, and leads a task in the Horizon Europe project ELIAS.
+His work has been selected for oral presentation at ICLR, ECCV, AAAI, WACV, ICME and ICIP. He is Principal Investigator of an FIS2 Starting Grant and an ANR JCJC project, has held two Hi!Paris chairs, and leads a task in the Horizon Europe project ELIAS.
 
 He serves as Area Chair for NeurIPS, CVPR, ICML, ICLR and ICASSP, as Associate Editor of *IEEE Transactions on Neural Networks and Learning Systems* and the *EURASIP Journal on Image and Video Processing*, and as Action Editor of *Transactions on Machine Learning Research*. He is an elected member of the IEEE Signal Processing Society Multimedia Signal Processing Technical Committee, an ELLIS member, an IEEE Senior Member and a Hi!Paris associate member. He received his Ph.D. in Physics from Politecnico di Torino in 2019 and his HDR from Institut Polytechnique de Paris in 2024.
 
@@ -49,6 +49,7 @@ He has {{ site.data.publications.main | size }} peer-reviewed publications; his 
 - [Till the Layers Collapse: Compressing a Deep Neural Network through the Lenses of Batch Normalization Layers](https://ojs.aaai.org/index.php/AAAI/article/view/34058), oral at AAAI 2025 (rank A\*)
 - [WiGNet: Windowed Vision Graph Neural Network](https://arxiv.org/pdf/2410.00807), oral at WACV 2025
 - [Denoising Diffusion Probabilistic Model for Point Cloud Compression at Low Bit-Rates](https://arxiv.org/pdf/2505.13316), oral at ICME 2025
+- [Weighted Ensemble Models Are Strong Continual Learners](https://link.springer.com/chapter/10.1007/978-3-031-73209-6_18), oral at ECCV 2024 (rank A\*)
 - [Packed-Ensembles for Efficient Uncertainty Estimation](https://openreview.net/forum?id=XXTyv1zD9zD), spotlight at ICLR 2023 (rank A\*)
 
 ## Grants and Funding {#grants}

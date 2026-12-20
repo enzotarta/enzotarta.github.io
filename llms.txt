@@ -23,7 +23,7 @@ sitemap: false
 
 ## Distinctions and leadership
 
-- Oral papers at ICLR 2026, ICIP 2026, AAAI 2025, WACV 2025 and ICME 2025; spotlight paper at ICLR 2023
+- Oral papers at ICLR 2026, ICIP 2026, AAAI 2025, WACV 2025, ICME 2025 and ECCV 2024; spotlight paper at ICLR 2023
 - Principal Investigator: FIS2 Starting Grant (Italian Ministry of University and Research), ANR JCJC; has held two Hi!Paris chairs; task leader in the Horizon Europe project ELIAS
 - Finalist, Multimedia Rising Star Award, IEEE MMSP 2025
 - Eduardo Caianiello Award, ICIAP 2023
