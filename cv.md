@@ -57,7 +57,7 @@ He has {{ site.data.publications.main | size }} peer-reviewed publications; his 
 
 - **ANR JCJC** (ANR-24-CE23-4369), French National Research Agency, Young Researchers programme, 2024 to 2028. Hosted at Télécom Paris; extraction of unbiased networks and their energy consumption in traditional classification tasks.
 - **Hi!Paris internal chair**, *Grounding Information Flow for Frugal AI*, 2025 to 2028
-- **FIS2 Starting Grant** (FIS-2023-03417, CUP D53C25002040001), Fondo Italiano per la Scienza, Italian Ministry of University and Research (MUR), 2026 to 2029. Hosted at the University of Turin; grounding the bias problem in foundation models, with guarantees and deployment on real devices, beyond classification.
+- **FIS2 Starting Grant** (FIS-2023-03417, CUP D53C25002040001), Fondo Italiano per la Scienza, Italian Ministry of University and Research (MUR), 2026 to 2029. Hosted at CNR-ISASI, Lecce (Institute of Applied Sciences and Intelligent Systems, Italian National Research Council); grounding the bias problem in foundation models, with guarantees and deployment on real devices, beyond classification.
 - **Hi!Paris external chair**, 3-year fixed-term assistant professor recruitment, 2021 to 2024
 
 ### As Task Leader or Team Member
