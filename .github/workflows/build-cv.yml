@@ -1,0 +1,59 @@
+name: Build CV PDF
+
+# Rebuilds assets/pdf/cv.pdf whenever cv.md (or the builder) changes on
+# gh-pages, and commits the PDF back. Can also be run by hand from the
+# Actions tab, e.g. to refresh the citation numbers printed in the PDF.
+
+on:
+  push:
+    branches: [gh-pages]
+    paths:
+      - "cv.md"
+      - "tools/build_cv.py"
+      - "tools/cv_template.tex"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One build at a time; a queued run builds the latest cv.md anyway.
+concurrency:
+  group: build-cv-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # Check out the branch tip, not the pushed commit, so that a queued run
+      # sees the PDF committed by the run before it.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install LaTeX and Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            texlive-latex-base texlive-latex-recommended texlive-latex-extra lmodern
+          pip install "mistune==3.4.0" pyyaml
+
+      - name: Build assets/pdf/cv.pdf from cv.md
+        run: python tools/build_cv.py
+
+      - name: Commit the PDF if it changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pdf/cv.pdf
+          if git diff --cached --quiet; then
+            echo "cv.pdf unchanged"
+          else
+            git commit -m "cv: rebuild cv.pdf from cv.md"
+            git pull --rebase
+            git push
+          fi
