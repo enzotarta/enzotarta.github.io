@@ -1,7 +1,8 @@
 name: Build CV PDF
 
-# Rebuilds assets/pdf/cv.pdf whenever cv.md (or the builder) changes on
-# gh-pages, and commits the PDF back. Can also be run by hand from the
+# Rebuilds assets/pdf/cv.pdf and _data/cv_counts.yml (the supervision numbers
+# printed by cv.md and llms.txt) whenever cv.md, team.csv or the builder
+# changes on gh-pages, and commits both back. Can also be run by hand from the
 # Actions tab, e.g. to refresh the citation numbers printed in the PDF.
 
 on:
@@ -9,6 +10,7 @@ on:
     branches: [gh-pages]
     paths:
       - "cv.md"
+      - "_data/team.csv"
       - "tools/build_cv.py"
       - "tools/cv_template.tex"
   workflow_dispatch:
@@ -45,15 +47,15 @@ jobs:
       - name: Build assets/pdf/cv.pdf from cv.md
         run: python tools/build_cv.py
 
-      - name: Commit the PDF if it changed
+      - name: Commit the PDF and counts if they changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/pdf/cv.pdf
+          git add assets/pdf/cv.pdf _data/cv_counts.yml
           if git diff --cached --quiet; then
             echo "cv.pdf unchanged"
           else
-            git commit -m "cv: rebuild cv.pdf from cv.md"
+            git commit -m "cv: rebuild cv.pdf and supervision counts"
             git pull --rebase
             git push
           fi
