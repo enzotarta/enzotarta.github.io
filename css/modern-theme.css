@@ -2009,6 +2009,50 @@ body.team-modal-open { overflow: hidden; }
 }
 .team-alum-list .alum-summary a { color: var(--blue-light); }
 
+/* Papers and news of a team member (tools/build_team_achievements.py):
+   in the pop-up for current members, collapsible under former members */
+.team-modal-achievements {
+  margin-top: 6px;
+  max-height: 36vh;
+  overflow-y: auto;
+  text-align: left;
+}
+/* Plain bulleted lists, not cards: `.container` is needed to outweigh the
+   `.container ul:not(.nav) li` rule (same approach as the news lists) */
+.team-papers,
+.container ul.team-papers {
+  list-style: disc !important;
+  padding-left: 18px !important;
+  margin: 6px 0 0 !important;
+  text-align: left;
+}
+.team-papers li,
+.container ul.team-papers li {
+  background: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 2px 0 !important;
+  margin-bottom: 0 !important;
+  color: var(--text-secondary) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+.container ul.team-papers li:hover {
+  background: none !important;
+  transform: none !important;
+}
+.team-papers a { color: var(--blue-light); }
+.team-alum-list .alum-achievements { margin-top: 3px; font-size: 13px; }
+/* Bootstrap sets summary to display: block, which hides the disclosure arrow */
+.team-alum-list .alum-achievements summary {
+  display: list-item;
+  list-style: disclosure-closed inside;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.team-alum-list .alum-achievements[open] summary { list-style-type: disclosure-open; }
+.team-alum-list .alum-achievements summary:hover { color: var(--text-secondary); }
+
 /* Static fallback list (crawler-readable; collapsed by default) */
 .research-list-fallback {
   margin-top: 30px;

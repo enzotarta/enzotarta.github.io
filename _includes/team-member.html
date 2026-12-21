@@ -1,4 +1,5 @@
 {% assign m = include.member %}
+{% assign ach = site.data.team_achievements[m.name] %}
 {% assign photo_src = m.photo | default: '/assets/img/avatar.png' %}
 {% if photo_src == '' %}{% assign photo_src = '/assets/img/avatar.png' %}{% endif %}
 <div class="col-md-3 text-center">
@@ -20,5 +21,9 @@
         {% if m.topic and m.topic != "" %}<em>{{ m.topic }}</em><br>{% endif %}
         {% if m.co_supervisor and m.co_supervisor != "" %}<em>Co-supervised with {{ m.co_supervisor }}</em><br>{% endif %}
         {% if m.previously and m.previously != "" %}<em>Previously: {{ m.previously }}</em><br>{% endif %}
+        {% if ach %}<template class="team-member-achievements">
+            {% if ach.summary %}<p class="team-modal-meta">{{ ach.summary }}</p>{% endif %}
+            {% include team-achievements.html record=ach %}
+        </template>{% endif %}
     </div>
 </div>

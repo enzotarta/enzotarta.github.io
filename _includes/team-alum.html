@@ -4,6 +4,7 @@
 {% endcomment %}
 
 {% assign m = include.member %}
+{% assign ach = site.data.team_achievements[m.name] %}
 {% assign body_html = m.summary | default: "" | markdownify %}
 {% assign body_one = body_html
     | replace: '<p>', ''
@@ -17,4 +18,10 @@
 
 <li>
     <strong>{{ m.name }}</strong><span class="alum-meta"> ({{ m.role }}{% if m.period and m.period != "" %}, {{ m.period }}{% endif %})</span>{% if body_one != "" %}: <span class="alum-summary">{{ body_one }}</span>{% endif %}
+    {% if ach %}
+    <details class="alum-achievements">
+        <summary>{{ ach.summary | default: "News" }}</summary>
+        {% include team-achievements.html record=ach %}
+    </details>
+    {% endif %}
 </li>

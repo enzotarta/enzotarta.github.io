@@ -163,6 +163,7 @@ description: >-
                 <p class="team-modal-topic" id="team-modal-topic"></p>
                 <p class="team-modal-meta" id="team-modal-cosupervisor"></p>
                 <p class="team-modal-meta" id="team-modal-previously"></p>
+                <div class="team-modal-achievements" id="team-modal-achievements"></div>
             </div>
         </div>
     </div>
@@ -176,6 +177,7 @@ description: >-
         var modalTopic = document.getElementById('team-modal-topic');
         var modalCo    = document.getElementById('team-modal-cosupervisor');
         var modalPrev  = document.getElementById('team-modal-previously');
+        var modalAch   = document.getElementById('team-modal-achievements');
         var closeBtn   = document.getElementById('team-modal-close');
         var cards      = document.querySelectorAll('.team-member');
         var lastFocus  = null;
@@ -200,6 +202,9 @@ description: >-
             setLine(modalTopic, '',                    card.getAttribute('data-topic'));
             setLine(modalCo,    'Co-supervised with',  card.getAttribute('data-co-supervisor'));
             setLine(modalPrev,  'Previously:',         card.getAttribute('data-previously'));
+            var achTpl = card.querySelector('template.team-member-achievements');
+            modalAch.innerHTML     = achTpl ? achTpl.innerHTML : '';
+            modalAch.style.display = achTpl ? '' : 'none';
             modal.classList.add('open');
             document.body.classList.add('team-modal-open');
             if (closeBtn) closeBtn.focus();

@@ -1,0 +1,5 @@
+# Other spellings of team members' names, as they appear in author lists or
+# news items. Read by tools/build_team_achievements.py; the key is the name
+# exactly as written in _data/team.csv.
+"Haicheng Wang and Zhemeng Yu": ["Haicheng Wang", "Zhemeng Yu"]
+"Nasim Bagheri Shouraki": ["Nasim Bagheri"]
