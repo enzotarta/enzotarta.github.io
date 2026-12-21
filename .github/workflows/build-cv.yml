@@ -13,6 +13,7 @@ on:
       - "_data/team.csv"
       - "tools/build_cv.py"
       - "tools/cv_template.tex"
+      - ".github/workflows/build-cv.yml"
   workflow_dispatch:
 
 permissions:
@@ -37,11 +38,19 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Usually takes a minute, but a slow package mirror once held it for 15.
+      # Stop after 5 minutes and try once more.
       - name: Install LaTeX and Python deps
+        timeout-minutes: 12
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends \
-            texlive-latex-base texlive-latex-recommended texlive-latex-extra lmodern
+          install_latex() {
+            sudo dpkg --configure -a
+            sudo timeout --kill-after=15 300 sh -c '
+              apt-get update -qq &&
+              apt-get install -y -qq --no-install-recommends \
+                texlive-latex-base texlive-latex-recommended texlive-latex-extra lmodern'
+          }
+          install_latex || { echo "::warning::LaTeX install failed or timed out, retrying"; install_latex; }
           pip install "mistune==3.4.0" pyyaml
 
       - name: Build assets/pdf/cv.pdf from cv.md
