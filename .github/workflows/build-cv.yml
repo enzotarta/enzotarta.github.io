@@ -1,7 +1,7 @@
 name: Build CV PDF
 
 # Rebuilds assets/pdf/cv.pdf and _data/cv_counts.yml (the supervision numbers
-# printed by cv.md and llms.txt) whenever cv.md, team.csv or the builder
+# and Ph.D. committees sentence of cv.md and llms.txt) whenever cv.md, team.csv or the builder
 # changes on gh-pages, and commits both back. Can also be run by hand from the
 # Actions tab, e.g. to refresh the citation numbers printed in the PDF.
 
@@ -55,7 +55,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "cv.pdf unchanged"
           else
-            git commit -m "cv: rebuild cv.pdf and supervision counts"
+            git commit -m "cv: rebuild cv.pdf and counts"
             git pull --rebase
             git push
           fi

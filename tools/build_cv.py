@@ -4,8 +4,8 @@
 Strips the Jekyll YAML frontmatter, parses the markdown with mistune (3.x),
 renders it to LaTeX through a custom renderer, splices the result into
 tools/cv_template.tex at the __BODY__ marker, and runs pdflatex.
-Before that it rewrites _data/cv_counts.yml, the supervision numbers that
-cv.md and llms.txt print (see write_counts).
+Before that it rewrites _data/cv_counts.yml, the supervision numbers and the
+Ph.D. committees sentence that cv.md and llms.txt print (see write_counts).
 
 Usage:  python3 tools/build_cv.py
 """
@@ -212,7 +212,9 @@ def resolve_site_data(text: str) -> str:
 # --- supervision counts ------------------------------------------------------
 # The Supervision sentence of cv.md (and llms.txt) reads its numbers from
 # _data/cv_counts.yml, rewritten on every build: Ph.D. and postdoc numbers come
-# from the lists printed in cv.md itself, the others from _data/team.csv.
+# from the lists printed in cv.md itself, the others from _data/team.csv. The
+# sentence opening the Ph.D. Examination Committees section is written the same
+# way, from the entries listed under it.
 
 def _bullet_names(text: str, label: str, required: bool = True) -> list[str]:
     """Comma-separated names after '- **<label>** ...:' in cv.md."""
@@ -239,6 +241,94 @@ def _table_rows(text: str, first_header: str) -> int:
     raise SystemExit(f"cv.md: no table with a '{first_header}' column to count")
 
 
+# Role as written in a committee entry -> name used in the sentence, in the
+# order the sentence lists them. "... and jury president" may follow any role.
+COMMITTEE_ROLES = {
+    "thesis reviewer": "thesis reviewer",
+    "thesis opponent": "faculty opponent",
+    "examiner": "examiner",
+    "committee member": "committee member",
+}
+PRESIDENT = " and jury president"
+
+COUNTRIES = set("""
+Albania|Algeria|Argentina|Armenia|Australia|Austria|Azerbaijan|Bangladesh|Belarus|Belgium
+Bolivia|Brazil|Bulgaria|Cameroon|Canada|Chile|China|Colombia|Costa Rica|Croatia|Cuba|Cyprus
+Czech Republic|Czechia|Denmark|Ecuador|Egypt|Estonia|Ethiopia|Finland|France|Georgia|Germany
+Ghana|Greece|Hong Kong|Hungary|Iceland|India|Indonesia|Iran|Iraq|Ireland|Israel|Italy
+Ivory Coast|Japan|Jordan|Kazakhstan|Kenya|Kuwait|Latvia|Lebanon|Liechtenstein|Lithuania
+Luxembourg|Macau|Malaysia|Malta|Mexico|Moldova|Monaco|Montenegro|Morocco|Nepal|Netherlands
+New Zealand|Nigeria|North Macedonia|Norway|Oman|Pakistan|Palestine|Peru|Philippines|Poland
+Portugal|Qatar|Romania|Russia|Rwanda|San Marino|Saudi Arabia|Senegal|Serbia|Singapore
+Slovakia|Slovenia|South Africa|South Korea|Spain|Sri Lanka|Sweden|Switzerland|Taiwan
+Thailand|Tunisia|Turkey|Uganda|Ukraine|United Arab Emirates|United Kingdom|United States
+Uruguay|Uzbekistan|Venezuela|Vietnam
+""".strip().replace("\n", "|").split("|"))
+COUNTRY_ALIASES = {"UK": "United Kingdom", "USA": "United States", "Korea": "South Korea",
+                   "Czechia": "Czech Republic", "UAE": "United Arab Emirates",
+                   "Türkiye": "Turkey", "The Netherlands": "Netherlands"}
+
+
+def _in_words(n: int) -> str:
+    small = ("zero one two three four five six seven eight nine ten eleven twelve thirteen "
+             "fourteen fifteen sixteen seventeen eighteen nineteen").split()
+    if n < 20:
+        return small[n]
+    if n > 99:
+        return str(n)
+    tens = "twenty thirty forty fifty sixty seventy eighty ninety".split()[n // 10 - 2]
+    return tens + (f"-{small[n % 10]}" if n % 10 else "")
+
+
+def committees_sentence(md_text: str) -> str:
+    """Count the entries of the Ph.D. Examination Committees section, each written
+    '- **Name**, *Title*. Role, University, Country, Date'."""
+    section = re.search(r"^## Ph\.D\. Examination Committees[^\n]*\n(.*?)(?=^## |\Z)",
+                        md_text, flags=re.M | re.S)
+    entries = re.findall(r"^[-*] .*$", section.group(1), flags=re.M) if section else []
+    if not entries:
+        raise SystemExit("cv.md: no entry under '## Ph.D. Examination Committees' to count")
+
+    total = dict.fromkeys(COMMITTEE_ROLES, 0)
+    presidents = dict.fromkeys(COMMITTEE_ROLES, 0)
+    countries = set()
+    for entry in entries:
+        m = re.match(r"[-*] \*\*.+?\*\*,\s*\*.+?\*\.\s*([^,]+),\s*(.+)$", entry)
+        if m is None:
+            raise SystemExit("cv.md: committee entry not written '- **Name**, *Title*. Role, "
+                             f"University, Country, Date':\n  {entry}")
+        role = m.group(1).strip().lower()
+        president = role.endswith(PRESIDENT)
+        role = role.removesuffix(PRESIDENT)
+        if role not in total:
+            raise SystemExit(f"cv.md: unknown committee role '{m.group(1)}' (use one of: "
+                             f"{', '.join(COMMITTEE_ROLES)}, optionally followed by "
+                             f"'{PRESIDENT.strip()}'):\n  {entry}")
+        total[role] += 1
+        presidents[role] += president
+        # "X, Sweden and Y, Finland": a joint thesis counts for both countries.
+        places = [p.strip() for p in re.split(r",| and ", m.group(2))]
+        found = {COUNTRY_ALIASES.get(p, p) for p in places} & COUNTRIES
+        if not found:
+            raise SystemExit("cv.md: no known country in this committee entry (check the "
+                             f"spelling or add it to COUNTRIES in tools/build_cv.py):\n  {entry}")
+        countries |= found
+
+    parts = []
+    for role, label in COMMITTEE_ROLES.items():
+        n, p = total[role], presidents[role]
+        if n:
+            part = f"{_in_words(n)} as {label}"
+            if p == n:
+                part += PRESIDENT
+            elif p:
+                part += f" ({_in_words(p)} also as jury president)"
+            parts.append(part)
+    n, c = len(entries), len(countries)
+    return (f"{_in_words(n).capitalize()} Ph.D. committee{'s' * (n > 1)} in {_in_words(c)} "
+            f"countr{'ies' if c > 1 else 'y'}: {', '.join(parts)}.")
+
+
 def write_counts(md_text: str) -> dict:
     with TEAM_CSV.open(encoding="utf-8") as f:
         team = list(csv.DictReader(f))
@@ -249,10 +339,11 @@ def write_counts(md_text: str) -> dict:
         "postdocs": len(_bullet_names(md_text, "Postdocs")),
         "research_engineers": sum(r["role"] == "Research Engineer" for r in team),
         "masters_students": sum(r["role"] in MASTERS_ROLES for r in team),
+        "committees_sentence": committees_sentence(md_text),
     }
     COUNTS_YML.write_text(
         "# Generated by tools/build_cv.py from cv.md and _data/team.csv; do not edit.\n"
-        + yaml.safe_dump(counts, sort_keys=False),
+        + yaml.safe_dump(counts, sort_keys=False, width=1000),
         encoding="utf-8",
     )
     return counts
